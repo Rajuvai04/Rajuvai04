@@ -1,0 +1,8 @@
+requests
+pymongo
+dnspython
+python-dotenv
+pyotp
+beautifulsoup4
+pillow
+tzdata
